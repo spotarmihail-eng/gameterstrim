@@ -1,0 +1,23 @@
+[gd_scene load_steps=7 format=3]
+
+[ext_resource type="Script" path="res://core/settings_screen.gd" id="ui"]
+[ext_resource type="PackedScene" path="res://modules/storage/storage.tscn" id="storage"]
+[ext_resource type="PackedScene" path="res://modules/characters/characters.tscn" id="characters"]
+[ext_resource type="PackedScene" path="res://modules/world/world.tscn" id="world"]
+[ext_resource type="PackedScene" path="res://modules/twitch/twitch.tscn" id="twitch"]
+[ext_resource type="PackedScene" path="res://modules/donations/donations.tscn" id="donations"]
+
+[node name="Main" type="Node"]
+
+[node name="SettingsScreen" type="CanvasLayer" parent="."]
+script = ExtResource("ui")
+
+[node name="Storage" parent="." instance=ExtResource("storage")]
+
+[node name="Characters" parent="." instance=ExtResource("characters")]
+
+[node name="World" parent="." instance=ExtResource("world")]
+
+[node name="Twitch" parent="." instance=ExtResource("twitch")]
+
+[node name="Donations" parent="." instance=ExtResource("donations")]
